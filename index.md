@@ -1,31 +1,28 @@
-# Privacy Policy for Shelf Life: Zombie Survivor
+# Privacy Policy for Zombie Survivor: Shelf Life
 
-Last updated: 19 December 2026
+Last updated: 25 December 2026
 
-This policy describes how Sycamore Hill Studios ("we", "us") handles information in the mobile game Shelf Life: Zombie Survivor (the "game"), package `com.sycamorehillstudios.shelflife`.
+This policy describes how Sycamore Hill Studios ("we", "us") handles information in the mobile game Zombie Survivor: Shelf Life (the "game"), package `com.sycamorehillstudios.shelflife`.
 
-**In short:** you do not need an account to play. Your game is saved on your device and, if you sign in with Google Play Games, in your own Play Games cloud save. We use Google services to run the game: Firebase (to check purchases, tune the game and find crashes), Google Play Games, Google Play Billing, and AdMob for rewarded ads, shown only when you choose to watch one. We do not sell your data.
+**In short:** you do not need an account to play. Your game is saved on your device and, if you sign in with Google Play Games, in your own Play Games cloud save. We use Google services to run the game: Firebase (to balance the game, find crashes and update its settings), Google Play Games, Google Play Billing, and AdMob for rewarded ads, shown only when you choose to watch one. Purchases also use Unity's in-app purchasing software. We have no server of our own that stores your data, and we do not sell it.
 
 ## Information on your device
 
-- **Your save.** Your progress, in-game currency balances, settings and a record of purchases already delivered are kept in the game's private storage on your device, with a few automatic backups. They leave your device only if you sign in with Play Games (see below).
-- **An install key.** A random key created by the game on your device, used only to protect your save from casual editing. It is never sent anywhere.
+- **Your save.** Your progress, in-game currency balances, settings and a record of the purchases already delivered are kept in the game's storage on your device, with one automatic backup copy. They leave your device only if you sign in with Play Games (see below), or if you have switched on Android's own backup, which keeps a copy of app data in your Google account.
 
-## Information handled by Google services
+## Information handled by Google and Unity
 
-- **Google Play Games Services (optional).** If you sign in with Play Games, Google provides your Play Games display name to the game, records your achievements and leaderboard scores, and keeps a copy of your save in Play Games Saved Games, stored with your Google account.
-- **Google Play Billing.** Purchases are made and recorded by Google Play. We do not receive your payment details.
-- **Firebase Authentication (anonymous).** The game signs in to Firebase with a random anonymous ID. It is not linked to your name, email or Google account. It lets our purchase check know which install a purchase belongs to.
-- **Purchase verification (Firebase Cloud Functions).** When you buy something, the game sends the Google Play purchase token and your anonymous ID to our function. The function checks the purchase with Google Play and confirms it, so you always get what you paid for. Google Play also tells us if a purchase is refunded. We keep a record of purchase tokens and their status for as long as needed to deliver purchases, handle refunds and prevent fraud.
-- **Firebase App Check and Play Integrity.** These check that requests come from a genuine copy of the game on a genuine device. They are used to prevent fraud and cheating on leaderboards.
-- **Firebase Analytics.** This records how the game is played: for example, stages started and finished, which mode, level-ups, purchases and ad views. It uses an app-instance ID, not your name. We use it to balance difficulty and fix problems. Analytics data is kept for 2 months and is not used for advertising.
-- **Firebase Crashlytics.** If the game crashes or the system stops it for using too much memory, a crash report is sent. It includes the device model, OS version, the state of the game at the crash and the app-instance ID.
-- **Firebase Remote Config.** The game downloads settings from us, such as event schedules and difficulty numbers, so we can change them without an update.
-- **Google AdMob (rewarded ads only).** The game shows an ad only when you tap a button that offers a reward, and never otherwise. When you watch one, AdMob may collect your device's advertising ID, an approximate location derived from your IP address, ad interaction data and diagnostic data. Where the law requires it, we ask for your consent first, and you can change your choice at any time in Settings → Privacy options. If you do not consent, ads are not personalized. Ad content is limited to a Teen rating.
+- **Google Play Games Services (optional).** If you sign in with Play Games, Google provides your Play Games display name to the game, records your achievements and leaderboard scores, and keeps a copy of your save in Play Games Saved Games, stored with your Google account. Other players can see your display name and score on leaderboards, depending on your Play Games privacy settings.
+- **Google Play Billing.** Purchases are made and recorded by Google Play. The game checks on your device that a purchase really comes from Google Play. We can see orders in Google Play's console, but we do not receive your payment details.
+- **Unity In-App Purchasing.** The game talks to Google Play Billing through software made by Unity Technologies. When you start or complete a purchase, that software sends Unity a record of it: the product and price, Google Play's order record, a session ID, the time the game was installed, and details of the device (model, Android version, languages, storage size and time since it was started). Unity uses it to report on and improve purchasing. It is governed by [Unity's privacy policy](https://unity.com/legal/privacy-policy). Nothing is sent if you never open a purchase.
+- **Firebase Analytics.** This records how the game is played: for example, stages started and finished, which mode, purchases and ad views. It uses an app-instance ID, not your name, and an approximate location derived from your IP address. We use it to balance difficulty and fix problems, not for advertising. Data tied to that ID is deleted by Google Analytics after 14 months at the latest. Where the law requires your consent and you refuse it, Analytics stays off.
+- **Firebase Crashlytics.** If the game crashes, a crash report is sent. It includes the device model, the Android version, what the game was doing when it crashed, and an installation ID. Google keeps crash reports for 90 days. Crash reports are off whenever Analytics is off.
+- **Firebase Remote Config.** The game downloads settings from us, such as event schedules and difficulty numbers, so we can change them without an update. Google uses a Firebase installation ID to answer the request.
+- **Google AdMob (rewarded ads only).** The game shows an ad only when you tap a button that offers a reward, and never otherwise. When ads are loaded or shown, AdMob may collect your device's advertising ID, an approximate location derived from your IP address, ad interaction data and diagnostic data. Where the law requires it, we ask for your consent first, and you can change your choice at any time in Settings → Privacy options. If you do not consent, ads are not personalized. We ask AdMob for ads rated Teen or below.
 
-These services are provided by Google and governed by Google's privacy policy as well as this one.
+The Google services are governed by [Google's privacy policy](https://policies.google.com/privacy) as well as this one.
 
-We do not collect your name, email address, phone number, contacts, photos, files, precise location or messages.
+We do not collect your name, email address, phone number, contacts, photos, files, precise location or messages. If you email us, we use your address only to answer you.
 
 ## How information is used
 
@@ -33,20 +30,20 @@ We do not collect your name, email address, phone number, contacts, photos, file
 - To deliver purchases and subscriptions, restore them on a new device, and handle refunds.
 - To show a rewarded ad, only when you choose to watch one.
 - To balance the game, fix crashes and plan events.
-- To prevent fraud and keep leaderboards fair.
-- To send local reminders, for example when the Till is full or an event starts, only if you turn them on in Settings. They are scheduled on your device; no push service is used.
+- To show leaderboards.
+- To send local reminders, for example when the Till is full or an event starts, only if you turn them on. They are scheduled on your device; no push service is used.
 
 ## Sharing
 
-We do not sell personal information and we do not share it with third parties other than Google, which processes data for the services above as our service provider and under its own terms.
+We do not sell personal information. It goes only to Google and Unity, for the services described above and under their own terms.
 
 ## Deleting your data
 
-- **In the game:** Settings → Delete my data. This deletes your Play Games cloud save, your anonymous Firebase account and its analytics, and then the save, backups and settings on your device.
-- **Uninstalling** the game deletes everything stored on your device.
+- **In the game:** Settings → Delete my data. If you are signed in with Play Games, this deletes your Play Games cloud save first. Then it resets your analytics ID, so earlier analytics are no longer connected to your game, and deletes the save and settings on your device.
+- **Uninstalling** the game deletes everything the game stored on your device. If Android's backup is on, a copy may stay in your Google account until you delete it there (device Settings → Google → Backup).
 - **Without the game installed:** follow the steps on our [data deletion page](delete-account), or email us.
 
-Purchases are recorded by Google Play under your Google account. We keep the purchase records described above for as long as needed for refunds and fraud prevention, and then delete them.
+Purchases are recorded by Google Play under your Google account, and Google and Unity keep those records under their own policies.
 
 ## Children
 
@@ -54,7 +51,7 @@ The game is made for players aged 13 and over. It is not directed at children, a
 
 ## Security
 
-Data exchanged with Google services is encrypted in transit. Your save is kept in the game's private storage on your device.
+Data exchanged with these services is encrypted in transit. Your save is kept in the game's own storage folder on your device.
 
 ## Your rights
 

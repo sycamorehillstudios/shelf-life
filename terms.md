@@ -1,8 +1,8 @@
-# Terms of Service for Shelf Life: Zombie Survivor
+# Terms of Service for Zombie Survivor: Shelf Life
 
-Last updated: 19 December 2026
+Last updated: 25 December 2026
 
-These terms apply to Shelf Life: Zombie Survivor ("the game"), made by Sycamore Hill Studios ("we"). By installing or playing the game you agree to them. If you do not agree, please do not use the game.
+These terms apply to Zombie Survivor: Shelf Life ("the game"), made by Sycamore Hill Studios ("we"). By installing or playing the game you agree to them. If you do not agree, please do not use the game.
 
 ## Your licence to play
 
@@ -16,7 +16,7 @@ Heroes, gear, items and in-game currencies:
 - have no cash value and cannot be exchanged for money or transferred to another player;
 - may be adjusted, rebalanced or retired as the game is updated.
 
-The odds for every Supply Crate are shown in the game before you open one.
+Some items hold random contents, such as Supply Crates, event bins and the prize wheel. Their odds are shown in the game before you use one.
 
 ## Purchases and subscriptions
 
