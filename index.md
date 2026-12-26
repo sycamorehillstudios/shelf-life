@@ -1,6 +1,6 @@
 # Privacy Policy for Zombie Survivor: Shelf Life
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 This policy describes how Sycamore Hill Studios ("we", "us") handles information in the mobile game Zombie Survivor: Shelf Life (the "game"), package `com.sycamorehillstudios.shelflife`.
 
@@ -37,7 +37,7 @@ We do not collect your name, email address, phone number, contacts, photos, file
 
 We do not sell your personal information for money. Some US state laws also count personalized ads as selling or sharing data. You can opt out at any time in Settings → Privacy options.
 
-Your information goes only to Google and Unity, for the services described above and under their own terms.
+Your information goes to Google and Unity, for the services described above and under their own terms. When you watch an ad, Google may also share ad data with its advertising partners, depending on your privacy choices.
 
 ## Deleting your data
 
