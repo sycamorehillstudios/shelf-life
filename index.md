@@ -4,7 +4,7 @@ Last updated: 25 December 2026
 
 This policy describes how Sycamore Hill Studios ("we", "us") handles information in the mobile game Zombie Survivor: Shelf Life (the "game"), package `com.sycamorehillstudios.shelflife`.
 
-**In short:** you do not need an account to play. Your game is saved on your device and, if you sign in with Google Play Games, in your own Play Games cloud save. We use Google services to run the game: Firebase (to balance the game, find crashes and update its settings), Google Play Games, Google Play Billing, and AdMob for rewarded ads, shown only when you choose to watch one. Purchases also use Unity's in-app purchasing software. We have no server of our own that stores your data, and we do not sell it.
+**In short:** you do not need an account to play. Your game is saved on your device and, if you sign in with Google Play Games, in your own Play Games cloud save. We use Google services to run the game: Firebase (to balance the game, find crashes and update its settings), Google Play Games, Google Play Billing, and AdMob for rewarded ads, shown only when you choose to watch one. Purchases also use Unity's in-app purchasing software. We have no server of our own that stores your data, and we do not sell it for money.
 
 ## Information on your device
 
@@ -35,7 +35,9 @@ We do not collect your name, email address, phone number, contacts, photos, file
 
 ## Sharing
 
-We do not sell personal information. It goes only to Google and Unity, for the services described above and under their own terms.
+We do not sell your personal information for money. Some US state laws also count personalized ads as selling or sharing data. You can opt out at any time in Settings → Privacy options.
+
+Your information goes only to Google and Unity, for the services described above and under their own terms.
 
 ## Deleting your data
 
